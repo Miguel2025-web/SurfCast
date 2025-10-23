@@ -1,0 +1,42 @@
+{
+  "name": "surfcast",
+  "version": "1.0.0",
+  "description": "TypeScript Node API",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint ./src ./test",
+    "lint:fix": "eslint ./src ./test --fix",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "yarn build && node dist/src/index.js",
+    "start-dev": "ts-node-dev 'src/index.ts'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Miguel2025-web/SurfCast.git"
+  },
+  "keywords": [
+    "nodejs",
+    "typescript",
+    "api"
+  ],
+  "author": "Jonatas Miguel",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Miguel2025-web/SurfCast/issues"
+  },
+  "homepage": "https://github.com/Miguel2025-web/SurfCast#readme",
+  "dependencies": {
+    "module-alias": "^2.2.3",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/module-alias": "^2.0.4",
+    "@types/node": "^24.9.1",
+    "@typescript-eslint/eslint-plugin": "^8.46.2",
+    "@typescript-eslint/parser": "^8.46.2",
+    "eslint": "^8.57.1",
+    "ts-node-dev": "^2.0.0"
+  }
+}

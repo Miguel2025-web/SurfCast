@@ -1,0 +1,87 @@
+{
+  "compilerOptions": {
+    // Define a versão do JavaScript de saída (ES2019 é moderno e compatível)
+    "target": "es2019",
+
+    // Como o TypeScript resolve módulos (Node é o padrão moderno)
+    "moduleResolution": "node",
+
+    // Tipo de módulo gerado (CommonJS é o padrão para Node.js)
+    "module": "commonjs",
+
+    // Bibliotecas padrão incluídas no projeto
+    "lib": ["es2019"],
+
+    // Gera arquivos de mapa (.map) para depuração
+    "sourceMap": true,
+
+    // Define o diretório de saída dos arquivos compilados
+    "outDir": "dist",
+
+    // Ativa todas as verificações de tipo estritas
+    "strict": true,
+
+    // Impede o uso de variáveis com tipo "any" implícito
+    "noImplicitAny": true,
+
+    // Exige verificação de valores nulos e indefinidos
+    "strictNullChecks": true,
+
+    // Verifica compatibilidade de tipos de funções
+    "strictFunctionTypes": true,
+
+    // Impede o uso de "this" implícito em funções
+    "noImplicitThis": true,
+
+    // Permite importar arquivos JSON diretamente
+    "resolveJsonModule": true,
+
+    // Garante que o modo estrito do JavaScript esteja sempre ativo
+    "alwaysStrict": true,
+
+    // Remove comentários dos arquivos compilados
+    "removeComments": true,
+
+    // Exige que todas as funções retornem explicitamente um valor
+    "noImplicitReturns": true,
+
+    // Facilita a importação de módulos CommonJS como se fossem ES Modules
+    "esModuleInterop": true,
+
+    // Permite importações padrão mesmo quando o módulo não as exporta
+    "allowSyntheticDefaultImports": true,
+
+    // Define o diretório base para resolução de caminhos relativos
+    "baseUrl": ".",
+
+    // Cria atalhos de caminho para facilitar importações
+    "paths": {
+      "@src/*": ["./src/*"],   // Permite usar "@src/..." ao invés de caminhos relativos
+      "@test/*": ["./test/*"]  // Facilita importações dentro da pasta de testes
+    },
+
+    // Define diretórios considerados raiz do projeto
+    "rootDirs": [
+      "./src",
+      "./test"
+    ],
+
+    // Permite o uso de decorators (como @Injectable, @Entity, etc.)
+    "experimentalDecorators": true,
+
+    // Gera metadados necessários para frameworks que usam decorators (ex: NestJS, TypeORM)
+    "emitDecoratorMetadata": true
+  },
+
+  // Arquivos incluídos na compilação
+  "include": [
+    "./src/**/*.ts",  // Inclui todos os arquivos .ts na pasta src
+    "./test/**/*.ts"  // Inclui todos os arquivos .ts na pasta test
+  ],
+
+  // Pastas ou arquivos que serão ignorados na compilação
+  "exclude": [
+    "./node_modules/*", // Ignora dependências externas
+    "dist"              // Ignora a pasta de saída da compilação
+  ]
+}

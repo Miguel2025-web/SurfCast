@@ -1,0 +1,25 @@
+{
+  // Define que este é o arquivo principal de configuração do ESLint
+  "root": true,
+
+  // Define o parser responsável por entender o código TypeScript
+  "parser": "@typescript-eslint/parser",
+
+  // Lista de plugins que adicionam regras extras ao ESLint
+  "plugins": [
+    "@typescript-eslint" // Plugin que adiciona suporte a regras específicas do TypeScript
+  ],
+
+  // Define conjuntos de regras pré-configurados (boas práticas recomendadas)
+  "extends": [
+    "eslint:recommended", // Regras recomendadas básicas do ESLint
+    "plugin:@typescript-eslint/eslint-recommended", // Adapta as regras do ESLint ao TypeScript
+    "plugin:@typescript-eslint/recommended" // Regras recomendadas específicas do TypeScript
+  ],
+
+  // Personalização de regras (sobrescreve comportamentos padrão)
+  "rules": {
+    // Desativa a regra que obriga interfaces a começarem com "I" (ex: IUsuario)
+    "@typescript-eslint/interface-name-prefix": 0
+  }
+}
